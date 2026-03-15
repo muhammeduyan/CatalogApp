@@ -7,7 +7,7 @@ const List<Map<String, dynamic>> sampleProductsJson = <Map<String, dynamic>>[
     'price': 109.95,
     'description': 'Günlük kullanım için dayanıklı sırt çantası.',
     'category': 'men\'s clothing',
-    'image': 'https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_.jpg',
+    'image': 'https://picsum.photos/id/1005/600/600',
     'rating': <String, dynamic>{'rate': 3.9, 'count': 120},
   },
   <String, dynamic>{
@@ -16,7 +16,7 @@ const List<Map<String, dynamic>> sampleProductsJson = <Map<String, dynamic>>[
     'price': 22.3,
     'description': 'Yumuşak kumaşa sahip günlük erkek tişörtü.',
     'category': 'men\'s clothing',
-    'image': 'https://fakestoreapi.com/img/71-3HjGNDUL._AC_UL1280_.jpg',
+    'image': 'https://picsum.photos/id/1011/600/600',
     'rating': <String, dynamic>{'rate': 4.1, 'count': 259},
   },
   <String, dynamic>{
@@ -25,7 +25,7 @@ const List<Map<String, dynamic>> sampleProductsJson = <Map<String, dynamic>>[
     'price': 55.99,
     'description': 'Mevsim geçişleri için rahat ve hafif ceket.',
     'category': 'men\'s clothing',
-    'image': 'https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_.jpg',
+    'image': 'https://picsum.photos/id/1018/600/600',
     'rating': <String, dynamic>{'rate': 4.7, 'count': 500},
   },
   <String, dynamic>{
@@ -34,7 +34,7 @@ const List<Map<String, dynamic>> sampleProductsJson = <Map<String, dynamic>>[
     'price': 9.99,
     'description': 'Zarif tasarımlı, eğitim amaçlı örnek aksesuar.',
     'category': 'jewelery',
-    'image': 'https://fakestoreapi.com/img/71YaJxTQ6RL._AC_UL640_QL65_ML3_.jpg',
+    'image': 'https://picsum.photos/id/1020/600/600',
     'rating': <String, dynamic>{'rate': 3.0, 'count': 400},
   },
   <String, dynamic>{
@@ -43,7 +43,7 @@ const List<Map<String, dynamic>> sampleProductsJson = <Map<String, dynamic>>[
     'price': 64.0,
     'description': 'Yüksek depolama ihtiyacı için taşınabilir disk.',
     'category': 'electronics',
-    'image': 'https://fakestoreapi.com/img/61IBBVJvSDL._AC_SY879_.jpg',
+    'image': 'https://picsum.photos/id/1044/600/600',
     'rating': <String, dynamic>{'rate': 3.3, 'count': 203},
   },
   <String, dynamic>{
@@ -52,7 +52,7 @@ const List<Map<String, dynamic>> sampleProductsJson = <Map<String, dynamic>>[
     'price': 109.0,
     'description': 'Hızlı veri aktarımı sunan SSD depolama çözümü.',
     'category': 'electronics',
-    'image': 'https://fakestoreapi.com/img/61U7T1koQqL._AC_SX679_.jpg',
+    'image': 'https://picsum.photos/id/1062/600/600',
     'rating': <String, dynamic>{'rate': 2.9, 'count': 470},
   },
 ];

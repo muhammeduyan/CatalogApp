@@ -100,13 +100,13 @@ class _MiniCatalogAppState extends State<MiniCatalogApp> {
       ),
       initialRoute: HomeScreen.routeName,
       routes: <String, WidgetBuilder>{
-        HomeScreen.routeName: (_) => HomeScreen(
+        HomeScreen.routeName: (BuildContext homeContext) => HomeScreen(
           products: sampleProducts,
           cartItemCount: _cartItems.length,
           onAddToCart: _addToCart,
-          onOpenCart: () => _openCart(context),
+          onOpenCart: () => _openCart(homeContext),
           onOpenProductDetail: (Product product) =>
-              _openProductDetail(context, product),
+              _openProductDetail(homeContext, product),
         ),
       },
       onGenerateRoute: _onGenerateRoute,
